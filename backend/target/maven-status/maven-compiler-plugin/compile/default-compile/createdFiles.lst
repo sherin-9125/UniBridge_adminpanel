@@ -1,0 +1,11 @@
+com\unibridge_admin\backend\controller\ReportController.class
+com\unibridge_admin\backend\repository\ReportRepository.class
+com\unibridge_admin\backend\BackendApplication.class
+com\unibridge_admin\backend\model\Resource.class
+com\unibridge_admin\backend\controller\ResourceController.class
+com\unibridge_admin\backend\repository\ResourceRepository.class
+com\unibridge_admin\backend\model\Report.class
+com\unibridge_admin\backend\repository\UserRepository.class
+com\unibridge_admin\backend\controller\DashboardController.class
+com\unibridge_admin\backend\controller\UserController.class
+com\unibridge_admin\backend\model\User.class
